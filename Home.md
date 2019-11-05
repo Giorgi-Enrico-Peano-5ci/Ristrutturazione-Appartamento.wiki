@@ -13,12 +13,12 @@ Inoltre il piano superiore si svilupperà con un ampia zona relax.
 
 Mi sono appena laureato e subito dopo sono riuscito a trovare un lavoro stabile, ben pagato che mi permette di iniziare questo progetto per andare a vivere da solo, in una casa tutta mia.
 Gli obiettivi sono molteplici poiché la grandezza dell’appartamento è importante ma ho già un idea di come realizzarlo.
-•	Ambienti luminosi e molto spaziosi
-•	Posto sufficiente per tutti gli elettrodomestici
-•	Studio privato per tutti i miei progetti
-•	Una casa tutta mia, moderna e domotica
-•	Posto sufficiente per tutte le mie cose
-•	Una camera per gli ospiti per eventuali evenienze
+* Ambienti luminosi e molto spaziosi
+* Posto sufficiente per tutti gli elettrodomestici
+* Studio privato per tutti i miei progetti
+* Una casa tutta mia, moderna e domotica
+* Posto sufficiente per tutte le mie cose
+* Una camera per gli ospiti per eventuali evenienze
 
 
 ## Obiettivi del progetto
