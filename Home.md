@@ -55,6 +55,31 @@ A nord di piazza San Carlo, a sud di Porta Nuova, ad est di piazza Vittorio ed i
 
 ## Piano logico temporale
 
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Conference%20Planning.png)
+
+
+
+## Costi
+
+Valutando tutte le attività presenti nell’ambito del progetto, faccio una stima dei costi relativa in base a tutti i lavori che bisognerà effettuare. Dunque ho stabilito un preventivo del progetto, ma ho tenuto una parte di budget per eventuali imprevisti durante i lavori.
+
+
+## Avanzamento lavori
+* Proposte per il progetto dall’architetto.
+* Richiesta finanziamento.
+* Richiesta accettazione permessi(comune, ed eventuali permessi del condominio).
+* Scelta delle forniture.
+* Inizio dei lavori.
+* Terminare impianto elettrico-
+* Terminare installazione Cucina.
+* Terminare installazione accessori, (impianto domotico).
+* Terminare installazione finestre.
+
+
+
+
+
+
 
 
 
