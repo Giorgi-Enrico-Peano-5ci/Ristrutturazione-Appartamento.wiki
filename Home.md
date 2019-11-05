@@ -28,10 +28,10 @@ Un’ampio salotto, molto spazioso e luminoso, per aver la possibilità di ospit
 
 ## Attori principali e loro ruolo
 
-1.	Commityente : io, che commissiono il lavoro.
+1.	Committente : io, che commissiono il lavoro.
 2.	Project Manager : io, che commissiono il lavoro.
 3.	Architetto : Dott. Giuggi.
-4.	Azienda edile :  Riustrutturazione Giuggi.
+4.	Azienda edile :  Ristrutturazione Giuggi.
 5.	Finanzieri : me stesso, Banca Sella.
 6.	Permessi : comune, condominio.
 7.	Disturbati: condomini.
@@ -48,12 +48,14 @@ A nord di piazza San Carlo, a sud di Porta Nuova, ad est di piazza Vittorio ed i
 1.	Imprevisti durante la costruzione del progetto che aumentano i costi e i tempi.
 2.	Ulteriori evenienze che faranno aumentare i tempi e i costi.
 3.	Coloro che sono impiegati nel progetto e nella costruzione potrebbero generare i lavori in tempi prolungati e superare quelli prefissati.
-4.	La qualita dei lavori può essere scadente.
-5.	Alla fine l’appartamento potrebbe risultare non sodisfacente per e me così da non risultare accogliente e piacevole
+4.	La qualità dei lavori può essere scadente.
+5.	Alla fine l’appartamento potrebbe risultare non soddisfacente per e me così da non risultare accogliente e piacevole
 
 
 
 ## Piano logico temporale
+
+
 
 
 
