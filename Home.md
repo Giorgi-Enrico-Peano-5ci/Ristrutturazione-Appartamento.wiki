@@ -42,6 +42,8 @@ Un’ampio salotto, molto spazioso e luminoso, per aver la possibilità di ospit
 Questo appartamento è situato nel centro di torino, precisamente in via roma 
 A nord di piazza San Carlo, a sud di Porta Nuova, ad est di piazza Vittorio ed infine a ovest di Porta Susa.
 
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Cattura.PNG)
+
 
 ## Analisi rischi
 
