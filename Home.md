@@ -36,7 +36,7 @@ Gli obiettivi sono molteplici poiché la grandezza dell’appartamento è import
 * impianto domotico
 
 
-             ### Lista elettrodomestici
+                - Lista elettrodomestici
                  * lavastoviglie
                  * lavatrice e asciugatrice
                  * vasca idromassaggio
