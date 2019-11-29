@@ -20,10 +20,34 @@ Gli obiettivi sono molteplici poiché la grandezza dell’appartamento è import
 * Posto sufficiente per tutte le mie cose
 * Una camera per gli ospiti per eventuali evenienze
 
+## Obbiettivi Specifici del progetto
+S = (Specific) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
+M = (Measurable) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
+A = (Achievable)  Resta coi piedi per terra, il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
+R = (Realistic)Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
+T = (Time-Based) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
-## Obiettivi del progetto
-Un’ampio salotto, molto spazioso e luminoso, per aver la possibilità di ospitare amici e poter vivere tranquillo. 
-4 camere da letto (2 per gli ospiti), 2 bagni (uno compreso di doccia e lavatrice, uno compreso di vasca idromassaggio mentre l'ultimo dedicato agli ospiti), 5 stanze (una dedicata allo studio privato, una stanza dedicata al relax, una dedicata due per armadio e una per armadio ospiti),impianto domotico, cucina dotata di lavastoviglie, al primo piano a fianco del salotto 
+## Obiettivi personali del progetto
+* Ampio salotto (spazioso e luminoso)
+* 4 camere da letto (2 per eventuali ospiti)
+* 2 bagni (uno compreso di lavatrice e doccia, uno compreso di vasca idromassaggio)
+* 5 stanze (una dedicata allo studio privato, una dedicata al relax, una dedicata come stanza privata, e due per cabina armadio)
+* 1 cucina dotata di lavastoviglie (a fianco del salotto)
+* impianto domotico
+
+
+             ### Lista elettrodomestici
+                 * lavastoviglie
+                 * lavatrice e asciugatrice
+                 * vasca idromassaggio
+                 * doccia
+                 * micronde
+                 
+
+                 
+                 
+
+
 
 
 ## Attori principali e loro ruolo
