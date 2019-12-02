@@ -100,7 +100,7 @@ Molto importante è valutare eventuali rischi durante il progetto così ho decis
 
 Valutando tutte le attività presenti nell’ambito del progetto, faccio una stima dei costi relativa in base a tutti i lavori che bisognerà effettuare. Dunque ho stabilito un preventivo del progetto, ma ho tenuto una parte di budget per eventuali imprevisti durante i lavori.
 
-![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Costi.png)
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Costi.PNG)
 
 
 ## Avanzamento lavori
