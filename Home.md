@@ -81,7 +81,7 @@ A nord di piazza San Carlo, a sud di Porta Nuova, ad est di piazza Vittorio ed i
 
 ## Piano logico temporale
 
-![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Conference%20Planning.png)
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Gant.png)
 
 
 
