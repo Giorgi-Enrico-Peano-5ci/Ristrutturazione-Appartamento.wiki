@@ -99,8 +99,8 @@ Molto importante è valutare eventuali rischi durante il progetto così ho decis
 ## Costi
 
 Valutando tutte le attività presenti nell’ambito del progetto, faccio una stima dei costi relativa in base a tutti i lavori che bisognerà effettuare. Dunque ho stabilito un preventivo del progetto, ma ho tenuto una parte di budget per eventuali imprevisti durante i lavori.
-Facendo una somma di tutto il necessario di cui ho bisogno ho deciso di fissare il budget a 100.00 euro lasciando un margine di 20.000 per eventuali imprevisti.
 
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Ristrutturazione-Appartamento/blob/master/Costi.png)
 
 
 ## Avanzamento lavori
