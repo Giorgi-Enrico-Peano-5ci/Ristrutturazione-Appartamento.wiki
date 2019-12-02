@@ -90,8 +90,10 @@ A nord di piazza San Carlo, a sud di Porta Nuova, ad est di piazza Vittorio ed i
 Molto importante è valutare eventuali rischi durante il progetto così ho deciso di fare una lista con possibili imprevisti nella quale potrei incappare durante la costruzione del progetto.
 
 * L'azienda edile o anche l'architetto potrebbero avere degli imprevisti dovuti alla quantità di lavoro e quindi i tempi di costruzioni su allungherebbero.
-*Imprevisti che faranno aumentare i costi del progetto, quindi è importante stipulare un budget per coprire eventualmente tali imprevisti.
-*Incomprensioni tra attività edile e Architetto che metterebbero a rischio la costruzione del progetto.
+
+* Imprevisti che faranno aumentare i costi del progetto, quindi è importante stipulare un budget per coprire eventualmente tali imprevisti.
+
+* Incomprensioni tra attività edile e Architetto che metterebbero a rischio la costruzione del progetto.
 
 
 ## Costi
